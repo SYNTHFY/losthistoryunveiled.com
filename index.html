@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (Google Ads 794-542-0452) -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TJ36VM2G"></script>
+<!-- Google tag (gtag.js — Google Ads 794-542-0452) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18506150680"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'AW-18506150680');
   window.LHU_SEND_TO = 'AW-18506150680/eTFqCIHIzrgdEJjmtfhE';
 </script>
 <meta charset="utf-8">
@@ -74,11 +75,24 @@
 </main>
 <footer>© 2026 Lost History Unveiled · Follow: <a href="https://www.youtube.com/@LostHistoryUnveil" rel="me">YouTube</a> · <a href="https://www.facebook.com/LostHistoryUnveil" rel="me">Facebook</a> · <a href="https://www.instagram.com/losthistoryunveiled/" rel="me">Instagram</a> · <a href="https://www.tiktok.com/@losthistoryunveil" rel="me">TikTok</a></footer>
 <script>
-  // Conversion: every click that sends a visitor to YouTube.
+  // Conversion: reliable beacon + callback before leaving to YouTube.
   document.querySelectorAll('a.watch').forEach(function(a){
-    a.addEventListener('click',function(){
-      dataLayer.push({event:'watch_click',link_url:a.href});
-      if(window.LHU_SEND_TO){gtag('event','conversion',{send_to:window.LHU_SEND_TO});}
+    a.addEventListener('click',function(e){
+      var url = a.href;
+      if(!url || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey){
+        if(window.LHU_SEND_TO){gtag('event','conversion',{send_to:window.LHU_SEND_TO,transport_type:'beacon'});}
+        return;
+      }
+      e.preventDefault();
+      var done = false;
+      function go(){ if(!done){ done = true; window.location = url; } }
+      setTimeout(go, 250);
+      dataLayer.push({event:'watch_click',link_url:url});
+      if(window.LHU_SEND_TO){
+        gtag('event','conversion',{send_to:window.LHU_SEND_TO,transport_type:'beacon',event_callback:go});
+      } else {
+        go();
+      }
     });
   });
 </script>

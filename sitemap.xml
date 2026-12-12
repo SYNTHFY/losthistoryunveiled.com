@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://losthistoryunveiled.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://losthistoryunveiled.com/episodes/the-largest-pyramid-on-earth-is-hiding-under-a-church/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://losthistoryunveiled.com/episodes/ai-is-coming-for-you-and-your-website/</loc>

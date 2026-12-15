@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://losthistoryunveiled.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://losthistoryunveiled.com/episodes/the-book-they-cut-from-the-bible-enoch-and-the-watchers-part-1/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://losthistoryunveiled.com/episodes/the-largest-pyramid-on-earth-is-hiding-under-a-church/</loc>
